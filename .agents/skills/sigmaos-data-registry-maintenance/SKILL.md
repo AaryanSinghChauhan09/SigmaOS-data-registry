@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-registry-maintenance
-description: Maintain SigmaOS-data-registry (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-data-registry (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-data-registry Maintenance & Parity Skill
