@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Data registry component for SigmaOS (declared scaffold; see STATUS.md).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-registry` · Version `0.1.0` · Kind `build_ci` · Category `DevOps`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
