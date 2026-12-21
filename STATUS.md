@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Data registry component for SigmaOS (declared scaffold; see STATUS.md).
+- **Description:** Scaffold stub — consolidated into SigmaOS-data-catalog.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-registry` · Version `0.1.0` · Kind `build_ci` · Category `DevOps`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
