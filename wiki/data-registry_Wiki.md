@@ -1,6 +1,6 @@
 # SigmaOS-data-registry Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-catalog
 
 ## Component contract
 

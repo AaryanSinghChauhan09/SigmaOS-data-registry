@@ -1,10 +1,10 @@
 # SigmaOS-data-registry
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-catalog
 
 ## Overview
 
-`SigmaOS-data-registry` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-registry` — Scaffold stub — consolidated into SigmaOS-data-catalog. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
