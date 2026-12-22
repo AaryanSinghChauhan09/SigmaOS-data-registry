@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-data-catalog
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-registry`
 - **Maturity:** Implemented
 - **Language:** rust
 
